@@ -1,0 +1,6 @@
+telethon
+termcolor
+tqdm
+alive-progress
+halo
+rich
