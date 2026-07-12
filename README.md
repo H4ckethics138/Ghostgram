@@ -23,11 +23,11 @@ Useful Note: You can add the account linked to this tool to hundreds of groups a
    - Create a new app and note the `API ID` and `API Hash`.
 2. Clone this repository:
    ```bash
-   git clone https://github.com/silverxpymaster/silvertgosint.git
+   git clone https://github.com/H4ckethics138/Ghostgram.git
    ```
 3. Navigate into the project folder:
    ```bash
-   cd silvertgosint
+   cd 
    ```
 4. Download the required libraries
    ```bash
@@ -35,7 +35,7 @@ Useful Note: You can add the account linked to this tool to hundreds of groups a
    ```
 4. Run the tool:
    ```bash
-   python silvertgosint.py
+   python TgOsint.py
    ```
 ## YouTube Tutorial
 [![Video Title]()
